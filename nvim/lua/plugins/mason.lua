@@ -20,7 +20,6 @@ local tools = {
     "stylua",
     -- Linters
     "golangci-lint",
-    "markdownlint",
     -- Debug adapters
     "js-debug-adapter",
     "delve",
