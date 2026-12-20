@@ -1,5 +1,5 @@
 hs.hotkey.bind({ "ctrl" }, ";", function()
-	local alacritty = hs.application.find('alacritty')
+	local alacritty = hs.application.find("alacritty")
 	if alacritty and alacritty:isFrontmost() then
 		alacritty:hide()
 	else
@@ -26,7 +26,7 @@ hs.hotkey.bind({ "option" }, "t", function()
 end)
 
 hs.hotkey.bind({ "ctrl" }, "]", function()
-	local slack = hs.application.find('slack')
+	local slack = hs.application.find("slack")
 	if slack and slack:isFrontmost() then
 		slack:hide()
 	else
@@ -35,7 +35,7 @@ hs.hotkey.bind({ "ctrl" }, "]", function()
 end)
 
 hs.hotkey.bind({ "ctrl" }, "[", function()
-	local discord = hs.application.find('discord')
+	local discord = hs.application.find("discord")
 	if discord and discord:isFrontmost() then
 		discord:hide()
 	else
@@ -44,11 +44,11 @@ hs.hotkey.bind({ "ctrl" }, "[", function()
 end)
 
 hs.hotkey.bind({ "ctrl" }, "b", function()
-	local arc = hs.application.find('arc')
+	local arc = hs.application.find("dia")
 	if arc and arc:isFrontmost() then
 		arc:hide()
 	else
-		hs.application.launchOrFocus("/Applications/Arc.app")
+		hs.application.launchOrFocus("/Applications/Dia.app")
 	end
 end)
 
@@ -62,7 +62,7 @@ hs.hotkey.bind({ "option" }, "r", function()
 end)
 
 hs.hotkey.bind({ "option" }, "s", function()
-	local spotify = hs.application.find('spotify')
+	local spotify = hs.application.find("spotify")
 	if spotify and spotify:isFrontmost() then
 		spotify:hide()
 	else
@@ -71,7 +71,7 @@ hs.hotkey.bind({ "option" }, "s", function()
 end)
 
 hs.hotkey.bind({ "option" }, "y", function()
-	local yaak = hs.application.find('yaak')
+	local yaak = hs.application.find("yaak")
 	if yaak and yaak:isFrontmost() then
 		yaak:hide()
 	else
@@ -80,7 +80,7 @@ hs.hotkey.bind({ "option" }, "y", function()
 end)
 
 hs.hotkey.bind({ "ctrl" }, "i", function()
-	local intellij = hs.application.find('intellij')
+	local intellij = hs.application.find("intellij")
 	if intellij and intellij:isFrontmost() then
 		intellij:hide()
 	else
